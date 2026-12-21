@@ -3,7 +3,7 @@
 
 [Read the full documentation here](https://juno-fx.github.io/Orion-Documentation/genesis6.4.0-orion4.11.1)
 
-## Deployment Chart v6.3.0
+## Deployment Chart v6.4.0
 
 This deployment chart includes the release images for Genesis (v6.11.0), Titan (v2.2.3), Terra (v4.3.0), Metrics Gatherer (v1.1.3), and Rhea (v1.2.3).
 
