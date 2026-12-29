@@ -68,6 +68,10 @@ spec:
             - name: {{ $key }}
               value: {{ $value }}
           {{- end }}
+          envFrom:
+            - secretRef:
+                name: orion-env
+                optional: true
           ports:
             - containerPort: 3000
               name: frontend
