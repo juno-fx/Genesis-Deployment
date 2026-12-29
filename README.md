@@ -82,6 +82,13 @@ ingress:
 
 ---
 
+## Genesis Environment Variables
+
+Plain values can be set with `env`. Sensitive values (such as auth credentials) can be kept out of your values file by storing them in a Secret named `orion-env` in the release namespace. Each of its keys becomes an environment variable. The Secret is optional: if it does not exist, Genesis starts without it.
+If a key is set in both places, `env` wins. Restart the genesis deployment after creating or changing the Secret, as running pods do not pick up the new values.
+
+---
+
 ## Testing
 
 All tests run on a local Kind cluster. They provision the full stack -- Kind cluster, ingress controller, ArgoCD v2.10.16, and the Genesis chart -- then validate the deployment.
